@@ -1,0 +1,23 @@
+# Never commit credentials or environment-specific secrets.
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.kdbx
+# Virtual machine images and exports
+*.vdi
+*.vhd
+*.vhdx
+*.vmdk
+*.ova
+*.ovf
+*.vbox
+*.vbox-prev
+# Local working material, raw reports, logs and transcripts
+private/
+exports/
+*.log
+*.docx
+*.pdf
+.DS_Store
